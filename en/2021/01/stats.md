@@ -16,9 +16,9 @@ quarter growth compared to previous quarter,
 
 
 ```python
-df = u.get_fred(1945,'GDPC1')
-df['growann'] = (  (  (1+df.pct_change())**4  )-1.0  )*100.0
-print (df['growann'].tail(5))
+dfg = u.get_fred(1945,'GDPC1')
+dfg['growann'] = (  (  (1+dfg.pct_change())**4  )-1.0  )*100.0
+print (dfg['growann'].tail(5))
 ```
 
 ```text
@@ -26,7 +26,7 @@ print (df['growann'].tail(5))
 2025-10-01    0.207735
 2026-01-01    2.491776
 2026-04-01    2.220208
-2026-07-01    3.369619
+2026-07-01    4.281933
 Name: growann, dtype: float64
 ```
 
@@ -37,7 +37,7 @@ print (df[['gdpyoy']].tail(6))
 df = u.get_fred(1970,'CPIAUCNS')
 df['inf'] = (df.CPIAUCNS - df.CPIAUCNS.shift(12)) / df.CPIAUCNS.shift(12) * 100.0
 df['inf'] = df['inf'].interpolate()
-print (df[['inf']].tail(6))            
+print (df[['inf']].tail(6)) 
 ```
 
 ```text
@@ -47,7 +47,7 @@ print (df[['inf']].tail(6))
 2025-10-01  2.046041
 2026-01-01  2.639173
 2026-04-01  2.191575
-2026-07-01  2.065739
+2026-07-01  2.290199
                  inf
 2026-05-01  4.248674
 2026-06-01  3.531425
@@ -56,6 +56,21 @@ print (df[['inf']].tail(6))
 2026-09-01  3.737685
 2026-10-01  3.737685
 ```
+
+```python
+gdp_q = dfg[["growann"]].copy()
+gdp_q.index = pd.to_datetime(gdp_q.index).to_period("Q").to_timestamp("Q")
+cpi_q = df[["inf"]].copy()
+cpi_q.index = pd.to_datetime(cpi_q.index).to_period("Q").to_timestamp("Q")
+cpi_q = cpi_q.groupby(cpi_q.index).mean()
+df_comb = gdp_q.join(cpi_q, how="outer").sort_index().dropna(how="all")
+u.two_plot(df_comb.tail(100), "growann", "inf")
+plt.savefig('gdpinf.jpg')
+```
+
+Growth and Inflation
+
+![](gdpinf.jpg)
 
 ## Wages and Unemployment
 

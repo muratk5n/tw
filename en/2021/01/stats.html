@@ -35,15 +35,15 @@ pd.set_option('display.max_columns', None)
 <p>GDP calc seen below is computed as annualized quarterly growth rate,
 quarter growth compared to previous quarter,
 <a href="https://www.fool.com/knowledge-center/how-to-calculate-the-annual-growth-rate-for-real-g.aspx">annualized</a>.</p>
-<pre><code class="language-python">df = u.get_fred(1945,'GDPC1')
-df['growann'] = (  (  (1+df.pct_change())**4  )-1.0  )*100.0
-print (df['growann'].tail(5))
+<pre><code class="language-python">dfg = u.get_fred(1945,'GDPC1')
+dfg['growann'] = (  (  (1+dfg.pct_change())**4  )-1.0  )*100.0
+print (dfg['growann'].tail(5))
 </code></pre>
 <pre><code class="language-text">2025-07-01    3.880334
 2025-10-01    0.207735
 2026-01-01    2.491776
 2026-04-01    2.220208
-2026-07-01    3.369619
+2026-07-01    4.281933
 Name: growann, dtype: float64
 </code></pre>
 <pre><code class="language-python">df = u.get_fred(1970,'GDPC1')
@@ -52,7 +52,7 @@ print (df[['gdpyoy']].tail(6))
 df = u.get_fred(1970,'CPIAUCNS')
 df['inf'] = (df.CPIAUCNS - df.CPIAUCNS.shift(12)) / df.CPIAUCNS.shift(12) * 100.0
 df['inf'] = df['inf'].interpolate()
-print (df[['inf']].tail(6))            
+print (df[['inf']].tail(6)) 
 </code></pre>
 <pre><code class="language-text">              gdpyoy
 2025-04-01  2.420614
@@ -60,7 +60,7 @@ print (df[['inf']].tail(6))
 2025-10-01  2.046041
 2026-01-01  2.639173
 2026-04-01  2.191575
-2026-07-01  2.065739
+2026-07-01  2.290199
                  inf
 2026-05-01  4.248674
 2026-06-01  3.531425
@@ -69,6 +69,17 @@ print (df[['inf']].tail(6))
 2026-09-01  3.737685
 2026-10-01  3.737685
 </code></pre>
+<pre><code class="language-python">gdp_q = dfg[[&quot;growann&quot;]].copy()
+gdp_q.index = pd.to_datetime(gdp_q.index).to_period(&quot;Q&quot;).to_timestamp(&quot;Q&quot;)
+cpi_q = df[[&quot;inf&quot;]].copy()
+cpi_q.index = pd.to_datetime(cpi_q.index).to_period(&quot;Q&quot;).to_timestamp(&quot;Q&quot;)
+cpi_q = cpi_q.groupby(cpi_q.index).mean()
+df_comb = gdp_q.join(cpi_q, how=&quot;outer&quot;).sort_index().dropna(how=&quot;all&quot;)
+u.two_plot(df_comb.tail(100), &quot;growann&quot;, &quot;inf&quot;)
+plt.savefig('gdpinf.jpg')
+</code></pre>
+<p>Growth and Inflation</p>
+<p><img alt="" src="gdpinf.jpg" /></p>
 <h2>Wages and Unemployment</h2>
 <p><a name='wages'></a></p>
 <p>Wages</p>
