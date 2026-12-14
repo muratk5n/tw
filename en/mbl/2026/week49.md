@@ -392,7 +392,7 @@ humanity"
 ---
 
 I did [double](../0119/2011/double-facepalm.jpg),
-[triple](mbl/../2017/triple_facepalm.jpg),
+[triple](mbl/../0119/2017/triple_facepalm.jpg),
 [quadruple](../2020/quadruple-facepalm.jpg), 
 [quintuple](../2020/quint-facepalm.jpg),
 [hexadic](../2023/hexadic_facepalm.jpg). 

@@ -49,26 +49,21 @@ print (df[['inf']].tail(6))
 2026-04-01  2.191575
 2026-07-01  2.290199
                  inf
-2026-05-01  4.248674
 2026-06-01  3.531425
 2026-07-01  3.364825
 2026-08-01  3.396548
 2026-09-01  3.737685
-2026-10-01  3.737685
+2026-10-01  3.707348
+2026-11-01  3.677011
 ```
 
 ```python
 gdp_q = dfg[["growann"]].copy()
-gdp_q.index = pd.to_datetime(gdp_q.index).to_period("Q").to_timestamp("Q")
 cpi_q = df[["inf"]].copy()
-cpi_q.index = pd.to_datetime(cpi_q.index).to_period("Q").to_timestamp("Q")
-cpi_q = cpi_q.groupby(cpi_q.index).mean()
-df_comb = gdp_q.join(cpi_q, how="outer").sort_index().dropna(how="all")
+df_comb = df[["inf"]].join(dfg[["growann"]], how="outer").sort_index().interpolate(method='linear')
 u.two_plot(df_comb.tail(100), "growann", "inf")
 plt.savefig('gdpinf.jpg')
 ```
-
-Growth and Inflation
 
 ![](gdpinf.jpg)
 

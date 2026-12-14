@@ -19,12 +19,6 @@ break down before the factoring of large numbers becomes possible"
 
 ---
 
-Do not let the monkey drive the car \#LLM
-
-[[-]](https://youtu.be/V_qzqY1bb7I?t=2960)
-
----
-
 
 ## Reference
 
@@ -66,6 +60,3 @@ Also on
 [Mastodon](https://mastodontech.de/@muratk5n),
 [Codeberg](https://muratk5n.codeberg.page/tw/en/),
 [Github](https://muratk5n.github.io/tw/en/)
-
-
-   

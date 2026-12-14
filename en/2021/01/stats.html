@@ -62,23 +62,19 @@ print (df[['inf']].tail(6))
 2026-04-01  2.191575
 2026-07-01  2.290199
                  inf
-2026-05-01  4.248674
 2026-06-01  3.531425
 2026-07-01  3.364825
 2026-08-01  3.396548
 2026-09-01  3.737685
-2026-10-01  3.737685
+2026-10-01  3.707348
+2026-11-01  3.677011
 </code></pre>
 <pre><code class="language-python">gdp_q = dfg[[&quot;growann&quot;]].copy()
-gdp_q.index = pd.to_datetime(gdp_q.index).to_period(&quot;Q&quot;).to_timestamp(&quot;Q&quot;)
 cpi_q = df[[&quot;inf&quot;]].copy()
-cpi_q.index = pd.to_datetime(cpi_q.index).to_period(&quot;Q&quot;).to_timestamp(&quot;Q&quot;)
-cpi_q = cpi_q.groupby(cpi_q.index).mean()
-df_comb = gdp_q.join(cpi_q, how=&quot;outer&quot;).sort_index().dropna(how=&quot;all&quot;)
+df_comb = df[[&quot;inf&quot;]].join(dfg[[&quot;growann&quot;]], how=&quot;outer&quot;).sort_index().interpolate(method='linear')
 u.two_plot(df_comb.tail(100), &quot;growann&quot;, &quot;inf&quot;)
 plt.savefig('gdpinf.jpg')
 </code></pre>
-<p>Growth and Inflation</p>
 <p><img alt="" src="gdpinf.jpg" /></p>
 <h2>Wages and Unemployment</h2>
 <p><a name='wages'></a></p>

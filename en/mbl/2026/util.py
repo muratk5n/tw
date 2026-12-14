@@ -1,6 +1,6 @@
 import pandas as pd, numpy as np, sys, datetime, subprocess, textwrap
 import matplotlib.pyplot as plt, folium, json, re, codecs, yfinance as yf
-import requests, urllib.request, os, fredapi, bdm, zipfile
+import requests, urllib.request, os, fredapi, bdm, zipfile, math
 from bs4 import BeautifulSoup
 from curl_cffi import requests
 import sentinel2
@@ -189,10 +189,10 @@ def flip_c(arg):
 
 def map_coords(center, coords, lines={}, zoom=5, colors={}, outfile="/tmp/out.html"):
     m = folium.Map(location=center, zoom_start=zoom)
-    folium.TileLayer(tiles="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+    folium.TileLayer(tiles="https://{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}",
             name='subdomains2',
             attr='attribution',
-            subdomains='mytilesubdomain'
+            subdomains= ['mt0', 'mt1', 'mt2', 'mt3'],
     ).add_to(m)
     for key,val in coords.items():
         folium.Marker(val, popup=folium.Popup(key, show=True)).add_to(m)
@@ -381,7 +381,55 @@ def comp_bond_yield(ticker):
                 
     cvals = np.array([float(x) for x in coupon_values])
     return float(np.mean(cvals))
-    
+
+def to_bearing(lat,lon,brng,d):
+    R = 6378.1 #Radius of the Earth
+    lat1 = math.radians(lat)
+    lon1 = math.radians(lon)
+    lat2 = math.asin( math.sin(lat1)*math.cos(d/R) +
+         math.cos(lat1)*math.sin(d/R)*math.cos(brng))
+    lon2 = lon1 + math.atan2(math.sin(brng)*math.sin(d/R)*math.cos(lat1),
+                 math.cos(d/R)-math.sin(lat1)*math.sin(lat2))
+    lat2 = math.degrees(lat2)
+    lon2 = math.degrees(lon2)
+    return lat2,lon2
+
+def eq_at(lat,lon,radius,ago,today=datetime.datetime.now(),minmag=5.0):
+
+    lat1,lon1 = to_bearing(lat,lon,np.deg2rad(45),radius)
+    lat2,lon2 = to_bearing(lat,lon,np.deg2rad(225),radius)
+    minx=np.min((lon1,lon2))
+    maxx=np.max((lon1,lon2))
+    miny=np.min((lat1,lat2))
+    maxy=np.max((lat1,lat2))
+    today = datetime.datetime.now()
+    start = today - datetime.timedelta(days=ago)
+
+    req = 'https://earthquake.usgs.gov/fdsnws'
+    req+='/event/1/query.geojson?starttime=%s&endtime=%s'
+    req+='&minlatitude=%d&maxlatitude=%d&minlongitude=%d&maxlongitude=%d'
+    req+='&minmagnitude=%f&orderby=time&limit=3000'
+    req = req % (start.isoformat(), today.isoformat(),miny,maxy,minx,maxx,minmag)
+    qr = requests.get(req).json()
+    res = []
+    for i in range(len(qr['features'])):
+        lat = qr['features'][i]['geometry']['coordinates'][1]
+        lon = qr['features'][i]['geometry']['coordinates'][0]
+        d = datetime.datetime.fromtimestamp(qr['features'][i]['properties']['time']/1000.0)
+        s = float(qr['features'][i]['properties']['mag'])
+        sd = d.strftime("%Y-%m-%d %H:%M:%S")
+        d = datetime.datetime.fromtimestamp(qr['features'][i]['properties']['time']/1000.0)
+        diff = (today-d).days+1
+        res.append([sd,s,lat,lon,diff])
+
+    df = pd.DataFrame(res).sort_values(by=0)
+    df.columns = ['date','mag','lat','lon','ago']
+    df = df.set_index('date')
+    res = dict((k + " magnitude:" + str(v['mag']),
+                [v['lat'],v['lon']]) for k,v in df.iterrows())    
+    return res
+
+
 if __name__ == "__main__": 
     if sys.argv[1] == "approv":
         trump_approval()
