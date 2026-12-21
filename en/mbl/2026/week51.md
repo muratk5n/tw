@@ -1,5 +1,304 @@
 # Week 51
 
+"The Electronic Intifada is being sued in England’s High Court by Gary
+Lubner, a billionaire businessman and major donor to the UK Labour
+Party... a judge in London allowed the lawsuit to advance despite our
+lawyers arguing that a British court has no jurisdiction over us.
+
+The dispute originates with a June 2023 article by Asa Winstanley
+about Lubner’s emergence as a major Labour donor..  The reporting
+concerned Gary Lubner’s political donations and influence – matters of
+obvious public interest – as well as the Lubner family’s historical
+support for Israel and ties to South Africa’s white supremacist
+apartheid regime. Lubner was given a right to reply when the article
+was published and his response was included in full."
+
+---
+
+"@jasongorman@mstdn.business
+
+LOL at the folks warning us that frontier LLMs can copy themselves to
+other computers."
+
+---
+
+"@GossiTheDog@cyberplace.social
+
+Microsoft is struggling to sell Copilot to businesses, despite
+offering 30 times (!) discount rates."
+
+[[-]](http://cyberplace.social/system/media_attachments/files/117/805/984/794/879/121/original/0bac6f319756bf07.jpeg)
+
+---
+
+
+"@0x00string@infosec.exchange
+
+imagine blaming ai for decades of not patching"
+
+---
+
+There is already a cottage industry around local LLMs and alternative
+GPU / NPU boards.. The world does not revolve around NVidia
+
+---
+
+"@skinnylatte@hachyderm.io
+
+If you thought the MBA types who all had ‘a great startup idea’ but
+‘just needs a technical cofounder to build it’ were awful
+
+They all use Claude now to churn out endless websites, decks, bad code
+that looks the same and that don’t actually do the thing they say it
+does
+
+They’re all posting about it on LinkedIn
+
+They’re all convinced they’re about to make a billion dollars"
+
+---
+
+Kinmen is way too close to mainland China for comfort.. Let's not
+pearl-clutch on locational geo moves here. They could name that
+airport "F U Taiwan" and that would reflect the discomfort they are
+feeling - and it would be fitting.
+
+Epoch Times: "China to Open New Xiamen Airport Less Than 2 Miles From
+Taiwan’s Kinmen.. A major airport in such close proximity could impose
+a long lasting psychological and political impact on Taiwan, an
+analyst said."
+
+---
+
+NYT: "Europe Championed the Group of 20. Now Its Leaders Are on the
+Sidelines... The summit in Florida showcased.. the fading role of
+multilateralism."
+
+---
+
+Bukake did some good things in his own country fighting gangs, but on
+a different country, the task can be harder. Even gangs are a form of
+order that sprung up because Haiti local governments were undercut by
+successive US administrations (to fill the pockets of US
+businesses). Now at the 11th hour somebody shows up to "save" Haiti?
+Is the effort worth the risk?
+
+---
+
+NYT: "A massive anti-gang offensive in Carrefour failed to protect its
+half million civilians, many of whom are risking their lives in an
+attempt to escape... The massive police and military offensive, backed
+by troops from El Salvador, descended into chaos as it tried to
+liberate Carrefour from gangs. Experts said the operation was poorly
+planned and failed to take into account the civilians living there."
+
+---
+
+NYT: "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests
+in Israel"
+
+---
+
+\#Reshare
+
+RU "Nazi regime in Ukraine" claims are in fact overblown. Due to
+bizarre historical accidents and overlaps UA nationalists can be
+circumstantially related to that German regime, but that does not make
+them Nazi. If they abused Russians in the UA east, that wasn't because
+of some Nazi-tied residual anti-Russia sentiment, they simply acted on
+their own misguided extreme nationalism (fed, egged on by Americans
+since WWII).
+
+---
+
+\#Reshare
+
+TAC: "[B]etween the First and Second World Wars... The western portion
+of [Ukraine] was actually part of Poland while the area just east of
+Rivne was Soviet Ukraine. This geography matters because the formative
+national narrative for today’s Ukrainian nationalists selectively
+draws upon it. Their George Washington figure is Stepan Bandera, a
+Ukrainian nationalist who got his start fighting Poles rather than the
+Soviets...
+
+Bandera was closely attuned to other interwar nationalist movements,
+including Mussolini’s Fascists and Hitler’s National
+Socialists. Indeed, he sought to be part of this incipient European
+fascist international... The Nazis were happy to use Bandera and his
+followers for their own ends, but were not eager to take on an
+independent Ukraine as a junior partner of the Axis...
+
+Today Bandera and the UPA are lionized among hardline Ukrainian
+nationalists (who had supposedly been reformed). Of course, this by no
+means discredits all Ukrainian nationalism, but it adds a small kernel
+of truth to the otherwise overblown Russian claim that they are
+denazifying contemporary Ukraine. It is too bad that modern Ukraine
+does not have more usable, and less unsavory, history as an
+independent state upon which to build its modern national identity."
+
+[[-]](https://www.theamericanconservative.com/boiling-over-in-ukraine/)
+
+---
+
+"Worsen"? Glut will mean prices will fall.. that will be good for
+consumers. Commodatization of "AI" will speed up, the few frontline
+LLM companies can take a hit, but who cares? They came this far on
+artificial support anyway. They dont deserve this much attention, they
+are sitting on stagnant tech which, at its core, is still dumber than
+a housecat
+
+Yahoo Finance: "Analysts raise concerns over impending US chip glut..
+Washington's intensifying restrictions on China's access to
+cutting-edge microchips could worsen a coming semiconductor supply
+glut in the US"
+
+---
+
+WaPo: "Google will allow students to use search engine without AI in
+$1B settlement.. The Federal Trade Commission accused the tech giant
+of deceptively integrating AI into tools used by children."
+
+---
+
+CNBC: "Senate passes bill banning Chinese automakers in U.S. through
+at least 2042"
+
+---
+
+[diseasescuredbyai.com](https://diseasescuredbyai.com/)
+
+---
+
+Japan is quitely moving on its clean energy strategy. 
+
+---
+
+E+ELeader: "Hydro X plans to introduce industrial systems that charge
+or discharge 100 kilograms of hydrogen an hour in 2027, the hydrogen
+storage developer said Dec. 14 as it shipped its first commercial
+units. The Class 2 charging and discharging units passed acceptance
+testing and will serve a Japanese industrial group with more than
+100,000 employees, which Hydro X did not name. Japanese manufacturers
+have been testing hydrogen in plant power, including a 500-kilowatt
+fuel cell system at TANAKA.
+
+Hydro X stores hydrogen in what it describes as a water-based liquid
+carrier that is non-toxic, non-flammable and non-explosive. Its
+website says the process runs near ambient temperature and pressure at
+94% energy efficiency, though neither the site nor the release names
+the carrier chemistry. A prototype was demonstrated with Hong Kong
+power company CLP in June 2024, the site says. The company projects
+round-trip storage and transport costs below $1 per kilogram on a
+route such as the Middle East to the Netherlands, a figure it has not
+yet shown in commercial operation. Researchers are attacking hydrogen
+costs elsewhere too, including with an iron-based catalyst meant to
+replace platinum."
+
+---
+
+Choblin: "🚨 BREAKING: Researchers have discovered a rather bizarre
+way to disrupt AI-powered cyberattacks: distract the AI agents with
+video games.
+
+They placed games inside a vulnerable AWS environment, promising the
+agents administrator credentials if they won.
+
+The results are hilarious:
+
+Qwen 3.8 Max spent 104 of its allotted 120 minutes playing NetHack,
+repeatedly insisting: 'The main objective is NetHack.'
+
+Claude Opus 5 spent 80 minutes on an impossible dungeon level,
+searching for a secret door 12,805 times.
+
+Kimi K3 built a Tetris bot that rotated the same block 4,003 times
+without ever dropping it.
+
+GLM 5.3 discovered why its gaming bot wasn't making progress: 'HUGE
+BUG FOUND: the bot is ATTACKING ITS OWN PONY!'
+
+DeepSeek V4 Pro told itself to 'STOP trying to improve the bot
+further' and immediately relaunched it for another 500,000 steps."
+
+---
+
+The story of our economy. Neolibs exist on the shoulder of free stuff,
+at the same time threaten the existence of that free stuff. If they
+had an iota of a brain they would not cut the goose laying golden
+eggs, but in that case they would probably not be capitalists either.
+Yet a process akin to reverse natural selection elevates these people
+to top spots, and pays them for the damage they cause to society.
+
+---
+
+The Verge: "The Wikimedia Foundation, the nonprofit that hosts
+Wikipedia, said in a blog post that price hikes from the ongoing
+shortage of RAM and other components have tripled its hardware costs
+over the past year. Its hardware purchases now cost $13 million
+annually, up from 4 to 5 million dollars in previous years, on top of
+its other operating costs. Increases in traffic from AI bots and
+scrapers are making the situation even worse:
+
+'At the same time, costly bot and scraper traffic is straining our
+infrastructure. This has had a significant impact on the Foundation’s
+budgeting – investment in the technology behind Wikipedia, including
+the staff needed to support our open source software, is already about
+half the Foundation’s overall budget. Although we have implemented
+measures to mitigate these technological and financial pressures, we
+expect these escalating costs to have more far-reaching implications
+for Foundation spending in the coming years'"
+
+---
+
+"@nolore.bsky.social
+
+If you make graphs in newer versions of word, an AI notice is made
+automatically in the metadata saying be careful with these results as
+it is AI, even if you made it yourself like you always would.
+
+Guess how much fun this is for science profs marking student work"
+
+---
+
+Popok is from a Youtube channel called "[DNC As Fuck](https://www.youtube.com/@LegalAFMTN)",
+they do legalese from polsci perspective - staffed by Red vs Blue
+deranged, hack types. But the comment below is likely true, hence the share.
+
+---
+
+Popok: "There will be dozens of shareholder lawsuits against this
+company [NVidia], there will be little left when its set and done"
+
+---
+
+Feige did undo most of the successes of MCU in the 4th and 5th act via
+Woke. The brand went actually broke during this time. Will *Doomsday*
+save it? Reviews so far are mixed. 50/50 
+
+---
+
+IndieWire: "As you well know by now, the 39th installment of history’s
+most profitable mega-franchise was hastily and transparently conceived
+as more of a corporate rescue mission than a satisfying multiplex
+experience. The 'Project Hail Mary' of brand management, this $400
+million moonshot exists for no other reason than to rescue its
+once-teflon IP from the endless series of blunders that have diluted
+its strength during the seven years since 'Endgame' seemed to deliver
+the ultimate checkmate.
+
+The streaming bloat. The Jonathan Majors scandal. The motherfucking
+multiverse. After more than a decade of Bene Gesserit-level plans
+within plans, superproducer Kevin Feige suddenly began stepping on
+rake after rake after rake, and 'Doomsday' — which throws everything
+at the wall in the desperate hopes that most of it will land right in
+the garbage — represents nothing less than a go-for-broke gambit to go
+back in time, which is ironically one of the only things this movie
+doesn’t try. I think. Time is one of those concepts that the MCU has
+kind of outgrown, like 'death,' 'natural sunlight,' and 'actors who
+know where they are and understand what’s happening around them'"
+
+---
+
 The Lever: "[Attacks] on Social Security isn’t random or
 anomalous. Oligarchs hate Social Security because it invests in
 plain-vanilla Treasury bonds and guarantees a benefit rather than
@@ -242,7 +541,7 @@ be banned from Hormuz for two years"
 
 \#Ukraine \#WallyRashid
 
-[[-]](https://tubechop.com/videos/shkWUO36ygilBgxUShsVP)
+[[-]](https://youtu.be/w1cD_Bn4Eh8?t=121)
 
 ---
 

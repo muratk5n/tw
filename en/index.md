@@ -1,25 +1,4 @@
 
-Pinned Posts
-
-\#Commodatization \#LLM
-
-[[-]](https://youtu.be/9kHM_G5SewA?t=97)
-
---- 
-
-Scott Aaronson: "Several researchers, including Leonid Levin, Gerard't
-Hooft, and Stephen Wolfram, have argued that quantum mechanics will
-break down before the factoring of large numbers becomes possible"
-
----
-
-"AI didn't break encryption. Here's what it did...."
-
-[[-]](https://youtu.be/-ChOAWtGjOM?t=128)
-
----
-
-
 ## Reference
 
 [Nations and Nationalism, Culture, Narratives](0119/2013/02/nations-and-nationalism.html)
@@ -60,4 +39,3 @@ Also on
 [Mastodon](https://mastodontech.de/@muratk5n),
 [Codeberg](https://muratk5n.codeberg.page/tw/en/),
 [Github](https://muratk5n.github.io/tw/en/)
-     
