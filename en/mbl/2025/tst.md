@@ -19,13 +19,4 @@ u.map_coords([25,46], {}, lines=corr, zoom=3, colors=colors, outfile="map18.html
 
 
 
-```python
-u.random_ufo_sighting()
-```
-
-
-
-
-
-
 

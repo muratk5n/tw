@@ -255,6 +255,10 @@ def schiller_conv():
     output_csv = 'schiller.csv'
     df_filtered.to_csv(output_csv, index=False)
 
+def mov_profit(budget, gross):
+  marketing = budget / 2
+  return float(np.round(gross - (budget + marketing + gross*0.4),2))
+    
 def rottentomatoes(movie):
     rel = movie.replace(" ", "_").lower()
     url = f"https://www.rottentomatoes.com/m/{rel}"

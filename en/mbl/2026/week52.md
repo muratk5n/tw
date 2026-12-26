@@ -1,5 +1,349 @@
 # Week 52
 
+TAC: "One of the various bogeys for the Trump administration’s
+supporters is the former House Speaker Paul Ryan, whose period of de
+facto rule over the party is remembered as an era of misplaced
+priorities at best and a sort of ghoulish, Chamber of
+Commerce–inflected reign of terror at worst. And fair enough! A narrow
+focus on slash-and-burn deregulation and tax cuts was, in retrospect,
+not perhaps the best way to approach the problems of the post–Cold War
+economy, and not only because it invited political retribution.
+
+That puts a humorous spin on the fact that, with the bluster and mild
+to moderate cronyism characteristic of the Trump age, the
+administration is in fact landing one of Ryan’s white whales sub rosa:
+Social Security privatization."
+
+---
+
+The movement is basically Clintonism repackaged.
+
+---
+
+The "Abundence" movement finally found its natural audience.
+
+---
+
+The Lever: "Abundance Turns Right — With Billionaire Backing.. At the
+latest Abundance Conference, Democratic-aligned policy wonks preached
+deregulation, courted Republicans, and sidestepped how their agenda
+could benefit the billionaires funding their movement."
+
+---
+
+The guy from *Fallout* was in it too, the cowboy, was playing another
+gunslinger
+
+---
+
+Scott Eastwood did play in a Western, the 2015 movie, *Diablo*
+
+---
+
+\#DrPhil
+
+[[-]](https://youtu.be/v96cqvj_Xg4?t=175)
+
+---
+
+IC: "'Netanyahu’s Intifada:' Déjà Vu All Over Again?"
+
+---
+
+IC: "The Netanyahu-Trump War on Iran was also a War on its Christians"
+
+---
+
+"@shutupmikeginn.bksy.social
+
+Its amazing how chatgpt knows everything about subjects I know nothing
+about, but is wrong like 40% of the time in things im an expert
+on. not going to think about this any further"
+
+---
+
+Daem.. MCU needs to reach sales near 2 billion to turn a profit from
+this one, even 1.5 bil is not enough.
+
+```python
+budget = 650
+gross = 1500
+u.mov_profit(budget, gross)
+```
+
+```text
+Out[1]: -75.0
+```
+
+---
+
+Forbes: "[We calculate] a very conservative $650 million production
+cost for Doomsday which makes sense given that the smaller-scale
+Deadpool & Wolverine cost 556.8 million in 2024"
+
+[[-]](https://www.forbes.com/sites/carolinereid/2026/12/22/why-avengers-doomsday-may-need-to-gross-at-least-25-billion-just-to-break-even/)
+
+---
+
+When I lived near a church in Germany with a loud bell, I did not like
+that either.
+
+People need to keep (organized) outward expressions of their beliefs
+to themselves.
+
+---
+
+Look at "Turkey" - bizarre screamy voices are heard five times a day,
+all over cities. Patently repugnant noise pollution. Anything that
+will stop that, is legit. Western countries should watch out,
+otherwise they will also end up like "Turkey"
+
+---
+
+If that means there will be less of loud Adhan, that is a good thing
+for that town.
+
+CBS News: "Protests in Wheaton force cancellation of village board
+meeting on Islamic center expansion"
+
+---
+
+"@moavis@mastodon.social
+
+A journalist asked ChatGPT for a report on Napster in the style of
+2001. Pangram, the AI detector, called it 100% human. He asked again
+for 2026 style and got 100% AI.
+
+Then he took a passage from one of his own articles and changed one
+year, 2026 to 2019. Its AI score fell from about 75% to 14%.
+
+He still finds the tool broadly accurate. I'd just hate to be marked
+down for living in the present."
+
+---
+
+Capitalism gamifies life in many ways, it introduced punishment /
+reward structure guiding people to certain patterns (which in excess
+provably failed society). 
+
+---
+
+Are there things we can learn from open-world adventure / action games
+to gamify the real world? To derive some benefits? I remember the
+Pokeman Go phenomenon 2016, the game placed virtual items onto
+real-world locations, people had to go hunt for them to win stuff. It
+even used augmented reality to display said items in the
+real-world. Can this idea be extended to a larger system?
+
+---
+
+I look at GTA topic as a spectator, I could not spend hours upon hours
+in a game. Not judging people who do.
+
+---
+
+They have huge problems around pedagogy, POV shifts. They are
+intimately tied to the chat, the to/fro interaction with user which
+becomes their undoing in any reasoning beyond encyclopedic knowledge
+and perhaps its single level adaption.
+
+---
+
+People have no idea how stupid these things are \#LLM
+
+---
+
+"@Nickiquote@mstdn.social
+
+The AI industry is full of credulous twits."
+
+---
+
+Business Insider: "Corbin Chamberlin [is] a Sedona-based witch who
+regularly comes to Palo Alto to sage offices and perform other such
+enchantments. 'The tech bros are hiring witches,' he confirmed. 'It's
+a thing.'
+
+Chamberlin, who works with clients in fashion, finance, and tech,
+described himself as a 'spiritual butler.'.. He said many of his
+clients in tech — and specifically at AI companies — skew younger,
+making them 'more open to the idea of a witch coming out and putting a
+citrine in a corner of their office to invite in abundance.'  Plus, he
+said, it's a competitive time. 'They're seeking all of the advantages
+they can get.'"
+
+---
+
+Amazon's "AI" failures compound. Just like when its [Just Walk Out](https://www.businessinsider.com/amazons-just-walk-out-actually-1-000-people-in-india-2024-4)
+solution failed -the tech was not able to use artificial intelligence
+to identify what customers bought in stores (a simple vision task for
+humans)-, had to rely on outsourcing to India instead (the joke is now AI
+stands for "An Indian"), another fail is on the news.
+
+---
+
+ABC.net.au: "Amazon pulls AI toys for children as investigation
+reveals one shared chemical weapons instructions"
+
+---
+
+The Times of Israel: "The White House is 'not paying attention' to
+former prime minister Benjamin Netanyahu’s claims about an attack on
+Iran that he ordered before leaving office earlier this month, a US
+official told The Times of Israel.. A Trump adviser who did watch the
+Fox News interview described it as giving off 'the vibe of a crazy
+ex'"
+
+---
+
+Tracing ancestry via recipes \#NatGeo \#Marsden
+
+[[-]](https://youtu.be/sWPKNPW5Aho)
+
+---
+
+"@404mediaco@mastodon.social
+
+Earlier this year, we placed a tracking device in a shipment of rare
+books to see which AI company was buying it, and found an Amazon
+facility where Amazon scans and destroys books."
+
+---
+
+Reuters: "China weights broader rare earth export curbs in showdown
+over US chip bill, sources say"
+
+---
+
+"@sundogplanets@mastodon.social
+
+GAWD 'Today, Starlink provides ubiquitous high-speed connectivity and
+has fundamentally solved the question of broadband access in
+America—without costing the taxpayer a single dime'
+
+...I can't even start to go through how many lies are in this one
+sentence."
+
+---
+
+US Big Agg obviously produces a lot of soy. The private complex "gets
+fed" at every level, some sell bombs, others sell services to
+construct buildings after bombings, some sell food supply services
+that no one needs. The profits keep coming.
+
+---
+
+Andreone: "Beyond inflating the ordinary costs of war, like armament
+production and military facility maintenance, and openly collaborating
+in war strategy, the U.S. government also indulged in various
+profligate expenditures that had no feasible benefit to American
+military objectives throughout the enduring conflicts in Afghanistan
+and Iraq.. the U.S. Department of Agriculture spent an.. $36 million
+in Afghanistan by investing in a 'soy program' to feed native Afghans,
+even though most knew that Afghan people neither ate soy nor enjoyed
+the taste of soy."
+
+---
+
+Julian Andreone: "[2024] By examining.. conflicts..  such as the Cold
+War and the War on Terror, we see evidence that the U.S. has become
+prone to inciting or escalating violence abroad for the reverse
+effect: stimulating economic growth by manufacturing a conflict that
+will artificially increase demand in key industries to wartime levels.
+In other words, the economic 'catch-up' previously understood as an
+immediate effect of war has come to be seen as an opportunity to turn
+a profit and, ultimately, a contributing cause of war.  World War II
+thus served as a point of transition in U.S. foreign policy, by which
+corporate America’s private interests started driving aggressive
+militarism to a substantially higher degree in conflicts thereafter,
+ultimately resulting in costly and unnecessary wars."
+
+---
+
+The Iran conflict had a side benefit, it allowed US mil to make an ass
+out of itself, showed that US is not an unbeatable force. Some could
+guess that by the successes of Iran proxies eg Houthis and Hezbollah
+judging Iran itself could display 10 times that, but once we saw it
+happen, we can now project the perf to China who would could easily
+display 10 times the capability that of Iran. 
+
+---
+
+A deal is actually is the best of both worlds - avoids a costly
+invasion for China, the backlash that might ensue from Japan and other
+nations, and China gets the influence it covets.
+
+The Atlantic: "[Cheng Li-wun, the leader of Taiwan’s Nationalist
+Party] told me that she did not ask Xi to ease up on the military
+threats. Their talks focused instead on a plan for Taiwan to drop its
+claim to independence, stop preparing for war, and move toward
+reconciliation with the mainland... When I visited Taiwan this spring,
+I saw clearly how little faith remained in the U.S. as a force for
+stability and protection. My questions about American support usually
+elicited a long pause or a sad smile. When the answers came, whether
+from politicians, military veterans, or ordinary citizens, nearly all
+described the U.S. as “unpredictable,” a flabby word on which to hang
+a nation’s fate. This loss of confidence has forced many in Taiwan to
+rethink their attitude toward China. Should they continue to prepare
+for a war they cannot win on their own? Or should they accept the deal
+that Cheng and Xi have apparently hatched?"
+
+---
+
+"America's biggest AI chip company Nvidia's rating has been
+downgraded, and the reason is the new US bill targeted at China. S&P
+Global Ratings downgraded Nvidia’s long-term credit rating by one
+notch to AA- from AA.. a move that could ripple across the broader
+artificial intelligence credit market."
+
+---
+
+Boomer science is full of brainrot.
+
+---
+
+I believe I found the best cut off date - anything in theoretical
+physics after 1945 can safely be ignored. The subsequent theories will
+effect no big applications, with added benefit the cut off will
+destroy most of modern cosmology, and you get to rewind the clock for
+grand theories. 
+
+---
+
+A generation in tune with hype, FOMO, empty excitement driven
+economics deserves the Jackson book. First edition came out in 1962,
+updated in the 90s, it dumbed down the brains of multiple generations
+starting with boomers who likely took the brunt of the ill-directed
+scientific damage. Look at them now, and the harm they've caused,
+especially in US.
+
+---
+
+Every generation gets the physics book it deserves
+
+---
+
+The Stratton book is full of mechanics based physics, it's not lost in
+a cloud of unapplicable formulas.
+
+---
+
+\#Schantz \#E&M
+
+[[-]](https://youtu.be/hskXZzqGEOs?t=1424)
+
+---
+
+\#Hegdeath \#Iran \#TCN
+
+[[-]](https://youtu.be/evvCvXHe3Ng?t=182)
+
+---
+
+Clint Eastwood \#RIP
+
+---
+
 "@thomasfuchs@hachyderm.io
 
 .. The fake anthropomorphic behavior is part of system prompts of LLMs
