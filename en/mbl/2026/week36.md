@@ -498,14 +498,6 @@ unless it gives up on the dollar.
 
 ---
 
-\#Reshare
-
-Old Trucks Are Better Than New Trucks
-
-[[-]](https://www.tiktok.com/@therealclawboss/video/7489581377545915678)
-
----
-
 ♪♬ "Con troppa America sui manifesti" ♪ ♪
 
 ---
