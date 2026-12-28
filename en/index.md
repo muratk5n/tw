@@ -1,4 +1,10 @@
 
+
+Codeberg, the main site of this blog, has been down. The posts below
+are the latest.
+
+---
+
 "@yosh@toot.yosh.is
 
 One of the reasons why Swiss trains are so punctual is because they
