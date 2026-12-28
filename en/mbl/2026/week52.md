@@ -463,14 +463,6 @@ accomplish next hinges on what it finds in residents’ basements."
 
 ---
 
-\#Reshare
-
-"Who the F**k Are the Houthis?"
-
-[[-]](https://youtu.be/8if9JHl8Gzw?t=187)
-
----
-
 "@androcat@toot.cat
 
 Just to make it completely clear:

@@ -1,6 +1,5 @@
 # Week 53
 
-
 "@pikesley@mastodon.me.uk
 
 Launching my new startup, 'Mendacity AI: We'll Definitely Rip Off

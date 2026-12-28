@@ -99,47 +99,6 @@ in Israel"
 
 ---
 
-\#Reshare
-
-RU "Nazi regime in Ukraine" claims are in fact overblown. Due to
-bizarre historical accidents and overlaps UA nationalists can be
-circumstantially related to that German regime, but that does not make
-them Nazi. If they abused Russians in the UA east, that wasn't because
-of some Nazi-tied residual anti-Russia sentiment, they simply acted on
-their own misguided extreme nationalism (fed, egged on by Americans
-since WWII).
-
----
-
-\#Reshare
-
-TAC: "[B]etween the First and Second World Wars... The western portion
-of [Ukraine] was actually part of Poland while the area just east of
-Rivne was Soviet Ukraine. This geography matters because the formative
-national narrative for today’s Ukrainian nationalists selectively
-draws upon it. Their George Washington figure is Stepan Bandera, a
-Ukrainian nationalist who got his start fighting Poles rather than the
-Soviets...
-
-Bandera was closely attuned to other interwar nationalist movements,
-including Mussolini’s Fascists and Hitler’s National
-Socialists. Indeed, he sought to be part of this incipient European
-fascist international... The Nazis were happy to use Bandera and his
-followers for their own ends, but were not eager to take on an
-independent Ukraine as a junior partner of the Axis...
-
-Today Bandera and the UPA are lionized among hardline Ukrainian
-nationalists (who had supposedly been reformed). Of course, this by no
-means discredits all Ukrainian nationalism, but it adds a small kernel
-of truth to the otherwise overblown Russian claim that they are
-denazifying contemporary Ukraine. It is too bad that modern Ukraine
-does not have more usable, and less unsavory, history as an
-independent state upon which to build its modern national identity."
-
-[[-]](https://www.theamericanconservative.com/boiling-over-in-ukraine/)
-
----
-
 "Worsen"? Glut will mean prices will fall.. that will be good for
 consumers. Commodatization of "AI" will speed up, the few frontline
 LLM companies can take a hit, but who cares? They came this far on
