@@ -1,4 +1,18 @@
 
+
+IC: "Vietnam: 52 Years after the U.S. Ecocide.. Regarding the victims
+of Agent Orange, a retired Vietnamese veteran spoke of having lost so
+many friends in the war that he wants to give back"
+
+---
+
+TDB: "Trump BFF Scrambles to Distance Himself From New
+Fiasco.. Netanyahu has pushed back against reports that Israeli
+intelligence suggesting Cuba could hit Mar-a-Lago with drones was
+given to Donald Trump before this week’s U.S. strikes."
+
+---
+
 "@jplebreton@mastodon.social
 
 Waymo can't function on rainy days that humans are capable of driving
@@ -75,6 +89,11 @@ The Lever: "Before Trump Bombed Cuba, D.C. Lobbyists Prepared To Cash
 In.. An Iran-Contra operative and other Washington insiders are
 positioning private investors to profit from regime change and the
 potential privatization of Cuba's economy."
+
+---
+
+TAC: "A U.S. Invasion of Cuba Would Be an Unmitigated Disaster.. Cuba
+is primed for the sort of insurgency the U.S. struggles to suppress."
 
 ---
 
