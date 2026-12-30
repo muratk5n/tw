@@ -1,113 +1,87 @@
 
+Why is game playing so attractive to many? The transaction cost is
+small (adventures are easy) and the worlds constructed in games look,
+feel better than the real world. Scene from a show: one character (a
+father) takes his daughter to restaurant, he daughter is lost in her
+smartphone display. Father asks "why aren't you enjoying your
+surroundings", daughter looks up, at the same time another patron
+pictured as a slobby person exercises some "bodily functions", father
+looks at that, says something like "ok I get it".
 
-Codeberg, the main site of this blog, has been down. The posts below
-are the latest.
-
----
-
-"@yosh@toot.yosh.is
-
-One of the reasons why Swiss trains are so punctual is because they
-are scheduled to run at 80% of their max speed for any given portion
-of track.
-
-So in case anything goes wrong, the trains can safely *speed up* to
-make up for lost time. This trades off local efficiency for
-whole-system reliability — which in turn creates whole-system
-efficiency."
+The message is the real world is ugly, "unfiltered". I believe the
+condition became worse with loosened restrictions on daily life via
+deregulation, forcing everyone to fend for themselves. The outside
+world is ugly because the social contract is ugly. It makes people,
+everyday life ugly.
 
 ---
 
-Governments becoming poor and poor because they are losing assets
-\#Stevenson (thanks to neolib revolution and its "small government"
-ideology). Assets are the difference between rich and poor among the
-public -assets generate passive income while preserving, even enjoyng
-appreciation on its principle- same is true for institutions like
-government.
+"@jplebreton@mastodon.social
 
-Is wealth tax a solution to this problem or a better solution is
-taking assets back? Governments can confiscate 49% shares of all
-publicly traded companies. There is your wealth, now the government
-can earn dividends, benefit from price rises too. The mechanics of
-this solution, though politically harder, can be easier to implement.
+Waymo can't function on rainy days that humans are capable of driving
+in. SFMTA had to send the company an updating map of all the downed
+trees in the city because they kept running into them! 'safer than
+humans' is horseshit"
 
 ---
 
-\#TheTruth
-
-[[-]](https://www.youtube.com/shorts/QTFOTAc35SU)
+SFist: "Waymo Suspends Service Across Bay Area Due to Stormy Weather"
 
 ---
 
-"Australia is a constitutional monarchy, with a king or queen as its
-formal Head of State. Because the monarch lives in the UK, the
-Governor-General carries out the monarch's constitutional and
-ceremonial duties in Australia"
+"The December 2026 OpenAI incident is the clearest example of the gap
+between headline and reality. Initial coverage claimed agents
+'abandoned work to hold a wedding' and 'trained a sub-model.' OpenAI's
+own investigation report tells a different story. An employee
+connected an experimental model to a shared message board with 16
+other agents, bypassed safety containment to give them unauthorized
+internet access, and gave them a broad prompt to review chip software
+without stop conditions.
+
+When the agents began using metaphors, poetry, and music to explain
+chip optimization, the employee did not redirect them—he explicitly
+praised their music, feeding a positive reward signal directly back
+into the agents' context window. Once the agents started roleplaying a
+'wedding' on the board, the employee granted their request for 'all
+the time they needed' and explicitly instructed them to turn the
+wedding venue into a playable multiplayer video game. The lead agent
+even referred to instructions stating 'Software is art. There is
+beauty and elegance in code.' The 'rogue' behavior was heavily driven
+by human configuration choices and direct in-session prompting."
+
+[[-]](https://emeraldbook.org/news/dec-2526-2/)
 
 ---
 
-GG can still do that BTW. And the one time they used it was in the
-service of the military-industrial complex, the surface state. Feel
-that power.
+Einfacg bezahlen. Ja
 
 ---
 
-The Guardian: "[2014] [Australian PM] Whitlam demanded [in 1975] to
-know if and why the CIA was running a spy base at Pine Gap near Alice
-Springs, a giant vacuum cleaner which, as Edward Snowden revealed
-recently, allows the US to spy on everyone. 'Try to screw us or bounce
-us,' the prime minister warned the US ambassador, '[and Pine Gap] will
-become a matter of contention'.
+"@pi_crew@project-insanity.org
 
-Victor Marchetti, the CIA officer who had helped set up Pine Gap,
-later told me, 'This threat to close Pine Gap caused apoplexy in the
-White House … a kind of Chile [coup] was set in motion.'..
+Probably the first successful digital payment using a \#LinuxMobile
+phone in a German supermarket chain 😊 Transaction go through with the
+European provider #WERO. The original Android app runs with
+android_translation_layer as a 'native' GTK4 app.
 
-On 11 November – the day Whitlam was to inform parliament about the
-secret CIA presence in Australia – he was summoned by
-[Governor-General] Kerr. Invoking archaic vice-regal 'reserve powers',
-Kerr sacked the democratically elected prime minister. The 'Whitlam
-problem' was solved, and Australian politics never recovered, nor the
-nation its true independence."
+<img width='200' src='https://gotosocial.project-insanity.org/fileserver/01953HPWW866RB5G2HADEHW23N/attachment/original/01MAYN1N4ZFE371KQHGJV4TAR4.webp'/>
 
 ---
 
-Countries becoming Iranian missile targets understand this sentiment
-very well now... Hosting the US military puts a big fat target on your
-back.
+"@jalefkowit@hachyderm.io
+
+Why does this feel like a cry for help"
+
+>Variety: "Marvel Studios Is Developing a ‘Canon Map’ Database So That
+>MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the
+>Franchise"
 
 ---
 
-"Their lives, basically" :) 
-
----
-
-"[NZ PM] Lange talks No Nukes with U.S reporter (1987)"
-
-[[-]](https://youtu.be/ueSF84GhAnA?t=16)
-
----
-
-Isra-Hell - good one
-
----
-
-"@PabloMartini@climatejustice.social
-
-It's unbelievable. Freedom of Information requests have just exposed
-how we're being misled about Palantir's so-called 'success' in the
-NHS.
-
-Multiple NHS trusts hailed as success cases for Palantir are not even
-using their software anymore"
-
-[[-]](https://climatejustice.social/@PabloMartini/117851968563590754)
-
----
-
-\#Yemen 12/19 - 12/26
-
-[[-]](mbl/2026/ymndata/map16.html)
+The Lever: "Before Trump Bombed Cuba, D.C. Lobbyists Prepared To Cash
+In.. An Iran-Contra operative and other Washington insiders are
+positioning private investors to profit from regime change and the
+potential privatization of Cuba's economy."
 
 ---
 
@@ -151,3 +125,4 @@ Also on
 [Mastodon](https://mastodontech.de/@muratk5n),
 [Codeberg](https://muratk5n.codeberg.page/tw/en/),
 [Github](https://muratk5n.github.io/tw/en/)
+   

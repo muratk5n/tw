@@ -1,5 +1,208 @@
 # Week 53
 
+"@jasongorman@mstdn.business
+
+It's hard to think of something much more dangerous than a giant
+software company that's out of ideas"
+
+---
+
+"@gbsills@vivaldi.net
+
+People need to remember what came before Fidel Castro in
+Cuba. Fulgencio Bautista, a dictator propped up by the United States
+led a regime that sold off 70% of all Cuban properties to rich
+Americans. He allowed the American mob free rein.. That's the good old
+days that these Miami politicians want to go back to."
+
+---
+
+Hey even Mr. End of History Fukuyama now supports nationalizing public
+services if there is no natural competition in an area. This guy had
+declared capitalism as the victor, said it had surpassed all the
+alternatives and there was nothing more to do except spread it all
+over the globe. It turns out there was more to do, eg avoiding it.
+
+---
+
+A lot of good left-wing approaches actually amount to
+confiscation. Nationalization of public services is basically
+confiscating private property and making it public. Medicare For All
+will be about taking over the business and customers of the health
+insurance industry, supplanting them.
+
+---
+
+"@scripting@daveverse.org
+
+Claude Code forgets the most basic things about the job it has been
+given, in writing, many times. When that happens, it’s incredibly hard
+to get it back on track. When things are going well, it’s a skilled
+collaborator. I don’t say that lightly. But I am it’s control loop,
+and that is very stressful for me."
+
+---
+
+About that... 
+
+"@LukaszOlejnik@mastodon.social
+
+For over 40 years we were promised programming in natural
+language. And in 2026 we FINALLY do have programming in natural
+language. 🎆"
+
+---
+
+"@joyce@hcommons.social
+
+One thing I've been thinking about recently. I can't scroll through my
+Mastodon feed without seeing posts trashing Amazon and people who buy
+from it. And probably rightly so. But I almost never see similar posts
+about Walmart, even though Walmart is arguably just as bad, just as
+damaging as Amazon. Economists talk about the 'Walmart Effect:'
+
+Walmart Supercenter openings are associated with a 2.2 pp (18%) rise
+in poverty.
+
+The increase in poverty persists for at least a decade after a
+Supercenter opens.
+
+Increases concentrate among younger, less-educated, and initially
+jobless adults.
+
+Annual household earnings fall by about 4%, linked to low-wage retail
+work.
+
+A quarter of the poverty rise reflects changing [household formation](https://www.sciencedirect.com/science/article/pii/S0927537126000795).
+
+And from what I've been able to research, Walmart has more employees
+on SNAP and Medicaid than Amazon."
+
+---
+
+Cuck Schumer, Clyburn had endorsed her
+
+---
+
+What happened to this woman
+
+[[-]](https://bsky.app/profile/did:plc:2rrp7amblhg3xoly5n5huiqv/post/3n5r5i4a2jk2f)
+
+---
+
+"@newsguyusa@flipboard.social
+
+'US attack on Cuba draws swift rebuke from Republicans and Democrats in
+Congress'" \#NYT
+
+---
+
+"@yosh@toot.yosh.is
+
+One of the reasons why Swiss trains are so punctual is because they
+are scheduled to run at 80% of their max speed for any given portion
+of track.
+
+So in case anything goes wrong, the trains can safely *speed up* to
+make up for lost time. This trades off local efficiency for
+whole-system reliability — which in turn creates whole-system
+efficiency."
+
+---
+
+Governments becoming poor and poorer because they are losing assets
+\#Stevenson (thanks to neolib revolution and its "small government"
+ideology). Assets are the difference between rich and poor among the
+public -assets generate passive income while preserving, even enjoying
+an appreciation on its principle- same is true for institutions like
+government.
+
+Is wealth tax a solution to this problem or a better solution is
+taking assets back? Governments can confiscate 49% shares of all
+publicly traded companies. There is your wealth, now the government
+can earn dividends, benefit from price rises too. The mechanics of
+this solution, though politically harder, can be easier to implement.
+
+---
+
+\#TheTruth
+
+[[-]](https://www.youtube.com/shorts/QTFOTAc35SU)
+
+---
+
+"Australia is a constitutional monarchy, with a king or queen as its
+formal Head of State. Because the monarch lives in the UK, the
+Governor-General carries out the monarch's constitutional and
+ceremonial duties in Australia"
+
+---
+
+GG can still do that BTW. And the one time they used it was in the
+service of the military-industrial complex, the surface state. Feel
+that power.
+
+---
+
+The Guardian: "[2014] [Australian PM] Whitlam demanded [in 1975] to
+know if and why the CIA was running a spy base at Pine Gap near Alice
+Springs, a giant vacuum cleaner which, as Edward Snowden revealed
+recently, allows the US to spy on everyone. 'Try to screw us or bounce
+us,' the prime minister warned the US ambassador, '[and Pine Gap] will
+become a matter of contention'.
+
+Victor Marchetti, the CIA officer who had helped set up Pine Gap,
+later told me, 'This threat to close Pine Gap caused apoplexy in the
+White House … a kind of Chile [coup] was set in motion.'..
+
+On 11 November – the day Whitlam was to inform parliament about the
+secret CIA presence in Australia – he was summoned by
+[Governor-General] Kerr. Invoking archaic vice-regal 'reserve powers',
+Kerr sacked the democratically elected prime minister. The 'Whitlam
+problem' was solved, and Australian politics never recovered, nor the
+nation its true independence."
+
+---
+
+Countries becoming Iranian missile targets understand this sentiment
+very well now... Hosting the US military puts a big fat target on your
+back.
+
+---
+
+"Their lives, basically" :) 
+
+---
+
+"[NZ PM] Lange talks No Nukes with U.S reporter (1987)"
+
+[[-]](https://youtu.be/ueSF84GhAnA?t=16)
+
+---
+
+Isra-Hell - good one
+
+---
+
+"@PabloMartini@climatejustice.social
+
+It's unbelievable. Freedom of Information requests have just exposed
+how we're being misled about Palantir's so-called 'success' in the
+NHS.
+
+Multiple NHS trusts hailed as success cases for Palantir are not even
+using their software anymore"
+
+[[-]](https://climatejustice.social/@PabloMartini/117851968563590754)
+
+---
+
+\#Yemen 12/19 - 12/26
+
+[[-]](ymndata/map16.html)
+
+---
+
 "@pikesley@mastodon.me.uk
 
 Launching my new startup, 'Mendacity AI: We'll Definitely Rip Off
