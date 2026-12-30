@@ -38,18 +38,15 @@ by human configuration choices and direct in-session prompting."
 
 Why is game playing so compelling to many? The transaction cost is
 small (adventures are easy) and the worlds constructed in games look,
-feel better than the real world. Scene from a show: one character (a
-father) takes his daughter to restaurant, he daughter is lost in her
-smartphone display. Father asks "why aren't you enjoying your
-surroundings", daughter looks up, at the same time another patron
-pictured as a slobby person exercises some "bodily functions", father
-looks at that, says something like "ok I get it".
+feel better than the real world.
 
-The message is the real world is ugly, "unfiltered". I believe the
-condition became worse with loosened restrictions on daily life via
-deregulation, forcing everyone to fend for themselves. The outside
-world is ugly because the social contract is ugly. It makes people,
-everyday life ugly.
+A scene from a show: a father takes his daughter to restaurant, he
+daughter is lost in her smartphone display. Father asks "why aren't
+you enjoying your surroundings", she looks up, at the same time
+another patron pictured as a slob type exercises certain "bodily
+functions", father looks at it, then says something like "ok I get
+it". The message is the real world is ugly, the screen, in a larger
+context computer games are not. 
 
 ---
 
