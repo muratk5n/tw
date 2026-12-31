@@ -262,10 +262,19 @@ def mov_profit(budget, gross):
 def rottentomatoes(movie):
     rel = movie.replace(" ", "_").lower()
     url = f"https://www.rottentomatoes.com/m/{rel}"
-    response = requests.get(url, impersonate="chrome")           
-    audience = re.findall('"audienceScore.*?"scorePercent":"(\d\d)%"',response.text, re.DOTALL)
-    critics = re.findall('"criticsScore.*?"scorePercent":"(\d\d)%"',response.text, re.DOTALL)
-    return {"critics": critics[0], "audience": audience[1]}
+    response = requests.get(url, impersonate="chrome")
+    html = response.text
+    patterns = {
+        "critics": r'data-WebMcpMovieManager="criticsScore"[\s\S]*?>(\d+)%</rt-text>',
+        "audience": r'data-WebMcpMovieManager="audienceScore"[\s\S]*?>(\d+)%</rt-text>',
+    }
+
+    scores = {
+        key: int(m.group(1))
+        for key, pat in patterns.items()
+        if (m := re.search(pat, html))
+    }
+    print (scores)
 
 def random_ufo_sighting():
     with zipfile.ZipFile('/opt/Downloads/ufo/ufo.csv.zip', 'r') as z:
@@ -289,17 +298,17 @@ def boxofficemojo(q):
     res = urllib.request.urlopen(url).read().decode('utf-8')
     reres = re.findall('a-size-medium a-link-normal a-text-bold" href="(.*?)"',res)
     url2 = "https://www.boxofficemojo.com" + reres[0]
-    res2 = urllib.request.urlopen(url2).read().decode('utf-8')
-    regex2 = 'a-section a-spacing-none mojo-performance-summary-table.*?Domestic.*?money">(.*?)<'
-    domestic = re.findall(regex2,res2,re.DOTALL)[0]
-    regex2 = 'a-section a-spacing-none mojo-performance-summary-table.*?International.*?money">(.*?)<'
-    intl = re.findall(regex2,res2,re.DOTALL)[0]
-    regex2 = 'a-section a-spacing-none mojo-performance-summary-table.*?Worldwide.*?money">(.*?)<'
-    worldwide = re.findall(regex2,res2,re.DOTALL)[0]
-    regex2 = 'Domestic Opening.*?money">(.*?)<'
-    domopen = re.findall(regex2,res2,re.DOTALL)[0]
-    return {"Domestic Opening": domopen, "Domestic": domestic,
-            "International": intl, "Worldwide Total": worldwide}
+    html = urllib.request.urlopen(url2).read().decode('utf-8')
+
+    pattern = re.compile(
+        r'class="mojo-hero-total mojo-hero-total-primary"[^>]*>'
+        r'.*?>Worldwide</span>'
+        r'.*?<span[^>]*class="[^"]*\bmoney\b[^"]*"[^>]*>\$([\d,]+)</span>',
+        re.DOTALL,
+    )
+
+    match = pattern.search(html)
+    return match.group(1) if match else None  # "1,639,945,708"    
 
 def calc_roce(ticker):
     stock = yf.Ticker(ticker)    
